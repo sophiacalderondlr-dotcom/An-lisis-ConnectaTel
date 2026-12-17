@@ -39,7 +39,7 @@ Explorar, limpiar y analizar los datos de clientes y su uso real de los servicio
 - Los planes **Básico (65%)** y **Premium (35%)** tienen un comportamiento de uso casi idéntico.
 - Segmentos por uso: **74% Uso medio**, **19.5% Bajo uso** y **7% Alto uso**.
 - La **edad no cambia** el patrón de uso entre grupos.
-- El segmento de **Alto uso** muestra un churn algo mayor (14.0% frente a ~11.5%), aunque es un grupo pequeño y conviene vigilarlo.
+- El segmento de **Alto uso** muestra un churn algo mayor (14.0% frente a 11.5%), aunque es un grupo pequeño y conviene vigilarlo.
 - Los outliers son uso intenso pero legítimo, por lo que se conservaron.
 
 ## Cómo ejecutar el notebook
