@@ -47,7 +47,7 @@ Explorar, limpiar y analizar los datos de clientes y su uso real de los servicio
 ### Opción A: Google Colab (recomendada)
 
 1. Abre [Google Colab](https://colab.research.google.com).
-2. Ve a **Archivo → Subir cuaderno** y selecciona `ConnectaTel_completo.ipynb` (o abre el notebook directamente desde este repositorio con **Archivo → Abrir cuaderno → GitHub**).
+2. Ve a **Archivo → Subir cuaderno** y selecciona `S7 Version-Estudiante-Project-ConnectaTel.ipynb` (o abre el notebook directamente desde este repositorio con **Archivo → Abrir cuaderno → GitHub**).
 3. Sube los tres archivos CSV al panel de archivos de la izquierda.
 4. En la celda de carga de datos, cambia las rutas para que apunten a los archivos subidos:
 
